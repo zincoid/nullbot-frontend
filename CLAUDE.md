@@ -38,7 +38,7 @@ The Index layout uses Vue `provide`/`inject` to share state with child views:
 
 ### API proxy
 
-- **Dev**: Vite dev server rewrites `/api/*` → `/nullbot/*` and forwards to `http://101.200.136.96:8080`
+- **Dev**: Vite dev server rewrites `/api/*` → `/nullbot/*` and forwards to `http://localhost:8080`
 - **Production**: Nginx at [nginx.conf](nginx.conf) does the same rewrite, with additional `/ws` WebSocket proxy for monitoring
 
 ### Path aliases
